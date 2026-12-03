@@ -1,121 +1,61 @@
 <h1 align="center">Alejandro Campoy Nieves</h1>
 
 <p align="center">
-  Machine Learning Engineer • Deep Reinforcement Learning • Control & Optimization
+  PhD in Computer Engineering · AI Software Engineer
+  <br/>
+  Applied AI · Agents & MCP · Software Engineering
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alejandro-campoy-nieves-12b9731aa">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>&nbsp;
-  <a href="https://orcid.org/0000-0002-4244-6583">
-    <img src="https://img.shields.io/badge/ORCID-00A6CE39?logo=orcid&logoColor=white" alt="ORCID"/>
-  </a>&nbsp;
-  <a href="https://scholar.google.com/citations?user=QDzMv44AAAAJ">
-    <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?logo=google&logoColor=white" alt="Google Scholar"/>
-  </a>&nbsp;
-  <a href="mailto:alejandroac79@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"/>
-  </a>&nbsp;
-  <a href="https://github.com/AlejandroCampoy?tab=followers">
-    <img src="https://img.shields.io/github/followers/AlejandroCampoy?label=Follow&style=flat&logo=github&logoColor=white&color=181717" alt="Follow"/>
-  </a>
+  <a href="https://www.linkedin.com/in/alejandro-campoy-nieves-12b9731aa">LinkedIn</a> ·
+  <a href="https://github.com/AlejandroCampoy">GitHub</a> ·
+  <a href="https://orcid.org/0000-0002-4244-6583">ORCID</a> ·
+  <a href="https://scholar.google.com/citations?user=QDzMv44AAAAJ">Google Scholar</a> ·
+  <a href="mailto:alejandroac79@gmail.com">Email</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/AlejandroCampoy">
-    <img src="https://img.shields.io/github/followers/AlejandroCampoy?logo=github&logoColor=white&style=for-the-badge&label=Followers&labelColor=1a1b27&color=7aa2f7" alt="GitHub followers"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/AlejandroCampoy?tab=repositories">
-    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAlejandroCampoy&query=%24.public_repos&style=for-the-badge&logo=github&label=public%20repos&labelColor=1a1b27&color=bb9af7" alt="Public repositories"/>
-  </a>
-</p>
+I’m an **AI Software Engineer with a PhD in Computer Engineering**, focused on turning applied AI into useful, maintainable software. My work spans deep reinforcement learning, industrial control, open-source engineering, and AI integrations.
 
-**Machine Learning Engineer** specialized in **Deep Reinforcement Learning** (*PPO, SAC, TD3...*) with experience in simulation-based environments and energy optimization.
+I care about the engineering around AI as much as the models: reproducible workflows, thoughtful evaluation, automation, and integrations that fit into the software people already use.
 
-Creator of [Sinergym](https://github.com/ugr-sail/sinergym) (⭐️ [![Sinergym Stars](https://img.shields.io/github/stars/ugr-sail/sinergym?style=social)](https://github.com/ugr-sail/sinergym)), an **open-source framework** for applying RL to building energy control using EnergyPlus. Background in AI research with published work on RL evaluation and explainability.
+## My main contribution
 
-Also interested in broader Machine Learning applications where RL, optimization, or decision-making systems can bring value.
+### [Sinergym](https://github.com/ugr-sail/sinergym)
 
-## 📚 Education
+I founded and led the development of **Sinergym**, an open-source Gymnasium framework for training and evaluating reinforcement-learning agents with EnergyPlus building simulations. I shaped its architecture and experimentation workflows, and built the engineering foundations around it: packaging, automated tests and releases, Docker environments, and documentation.
 
-- 🎓 PhD in Deep Reinforcement Learning (Artificial Intelligence) for Building Energy Optimization - University of Granada | 2021–2025
-  - ⭐ Awarded with “Cum Laude” distinction (highest honors)
-- 🎓 Master’s Degree in Computer Engineering – University of Granada | 2018–2019
-- 🎓 Bachelor’s Degree in Computer Engineering – University of Granada | 2014–2018
-  - ✔️ Specialization in Computing and Intelligent Systems  
+Sinergym has grown from a research prototype into a maintained platform used in peer-reviewed research, with **80+ academic citations**.
 
-## 🧪 Technical Expertise
+## Beyond Sinergym
 
-**Reinforcement Learning**
-- PPO, SAC, TD3 and other deep reinforcement learning algorithms (Stable-Baselines3, RLlib)
-- Continuous control and simulation-based learning environments
-- Reward design, policy evaluation, and performance analysis
+- **Applied AI and sim-to-real:** developed and evaluated DRL control for building systems, taking policies from simulation toward occupied buildings with iterative validation and safe fallbacks. One digital-twin evaluation showed **around 20% lower energy use while maintaining thermal comfort**; this was not a production measurement.
+- **Agents and MCP:** built a FastAPI/FastMCP integration connecting conversational agents to existing APIs and product capabilities.
+- **ML engineering and automation:** built reproducible training and evaluation workflows, experiment tracking, CI/CD, and containerized tools; ran large-scale DRL sweeps across roughly 300 AWS machines using a company-managed scaling service.
 
-**Machine Learning & Systems Design**
-- Design of ML systems for sequential decision-making problems
-- Experimentation and evaluation of learning algorithms
-- Modeling of simulation-based environments for RL research
-- Engineering, MLOps and applicability
+## Education
 
-**Tools & Frameworks**
-- PyTorch, pandas, numpy
-- Gymnasium
-- EnergyPlus
-- Scientific Python ecosystem
+**PhD in Computer Engineering (AI / Deep Reinforcement Learning)** · University of Granada · 2025 · *Cum Laude*
 
-**Application Domains**
-- Energy optimization systems
-- Control and decision-making under uncertainty
-- Industrial simulation-based optimization
+My research and engineering work has been published in peer-reviewed venues. The full list is available below and on [Google Scholar](https://scholar.google.com/citations?user=QDzMv44AAAAJ).
 
-### Sinergym
-👉 https://github.com/ugr-sail/sinergym
+<details>
+<summary>Publications</summary>
 
-An open-source framework for **training and evaluating Reinforcement Learning agents in realistic building energy simulation environments**.
+<!-- START PAPERS -->
 
-#### ⚙️ Key Features
-- Integration of EnergyPlus + Gymnasium for realistic RL simulation
-- Modular architecture for building and extending RL environments
-- Benchmarking of deep reinforcement learning algorithms
-- Standardized interface for continuous control problems
-- Designed for reproducible RL experimentation
-- Comparison with classical control strategies
-
-#### 🏗 Engineering Contributions
-- End-to-end RL workflows
-- Containerized execution environments (Docker)
-- Automated training and evaluation workflows
-- Structured configuration-based experimentation
-- Full documentation using Sphinx
-- Unit testing and reproducibility practices
-
-#### 👨‍💻 My Role
-- Lead developer and system designer
-- RL experimentation and evaluation methodology
-- Architecture of simulation-based RL environments and project delivery (packaging, CI/CD, docs)
-
-## 📝 Publications
+## 📚 My Publications
 
 - 📄 [Sinergym – A virtual testbed for building energy optimization with Reinforcement Learning](https://doi.org/10.1016/j.enbuild.2024.115075) (2025)
-- 📄 [Exploring Deep Reinforcement Learning Algorithms for Enhanced HVAC Control](https://doi.org/10.1007/978-3-031-65993-5_33) (2024)
+- 🎤 [Exploring Deep Reinforcement Learning Algorithms for Enhanced HVAC Control](https://doi.org/10.1007/978-3-031-65993-5_33) (2024)
 - 📄 [An experimental evaluation of deep reinforcement learning algorithms for HVAC control](https://doi.org/10.1007/s10462-024-10819-x) (2024)
-- 📄 [Explaining Deep Reinforcement Learning-Based Methods for Control of Building HVAC Systems](https://doi.org/10.1007/978-3-031-44067-0_13) (2023)
-- 📄 [Sinergym: a building simulation and control framework for training reinforcement learning agents](https://doi.org/10.1145/3486611.3488729) (2021)
+- 🎤 [Explaining Deep Reinforcement Learning-Based Methods for Control of Building HVAC Systems](https://doi.org/10.1007/978-3-031-44067-0_13) (2023)
+- 🎤 [Sinergym: a building simulation and control framework for training reinforcement learning agents](https://doi.org/10.1145/3486611.3488729) (2021)
 
-👉 Full list: https://scholar.google.com/citations?user=QDzMv44AAAAJ
+<!-- END PAPERS -->
 
-## 🎯 Interests
-
-- Applying RL to **real-world systems**
-- Continuous Control
-- End-to-end products (not only offline experiments)
-- Energy & sustainability
-- Industrial optimization
-- Bridging **research → production** with engineering discipline (tests, CI, packaging, docs)
+</details>
 
 ---
 
-⭐️ If you're working on RL, control, or applied ML — feel free to connect!
+I’m interested in making AI useful to the people who build and operate software: start with real workflows, automate what helps, and make the reliable path the easy path. Feel free to connect.
  
